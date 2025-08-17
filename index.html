@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MAI Cocoon — Trang chủ</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="nav">
+  <div class="container nav-inner">
+    <div class="logo">MAI <span style="opacity:.6">•</span> Cocoon</div>
+    <nav class="menu" aria-label="Main navigation">
+      <a href="index.html">Trang chủ</a>
+      <a href="products.html">Sản phẩm</a>
+      <a href="about.html">Giới thiệu</a>
+      <a href="blog.html">Bài viết</a>
+      <a href="contact.html">Liên hệ</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+    <div class="search-cart">
+      <input class="search" placeholder="Tìm sản phẩm..." id="searchInput" />
+      <button class="cart-btn" id="cartBtn">Giỏ (<span id="cartCount">0</span>)</button>
+    </div>
+  </div>
+</header>
+
+  <main class="container">
+    <section class="hero card">
+      <div class="hero-left">
+        <h1>Vẻ đẹp thuần Việt<br><span style="color:var(--accent-dark)">từ thiên nhiên</span></h1>
+        <p>Chăm sóc da sạch — lành — thân thiện môi trường. Sản phẩm thuần thực vật, không thử nghiệm trên động vật.</p>
+        <div class="hero-ctas">
+          <a class="btn primary" href="products.html">Khám phá sản phẩm</a>
+          <a class="btn ghost" href="about.html">Câu chuyện thương hiệu</a>
+        </div>
+      </div>
+      <div class="card" style="padding:12px;display:flex;align-items:center;justify-content:center">
+        <img src="assets/Hero.jpg" alt="hero" style="max-width:100%;border-radius:8px" />
+      </div>
+    </section>
+
+    <section style="margin-top:28px">
+      <div class="section-title">
+        <h2>Sản phẩm nổi bật</h2>
+        <div class="kv"><span>Gợi ý cho bạn</span></div>
+      </div>
+      <div id="featuredList" class="product-grid"></div>
+    </section>
+
+    <section style="margin-top:28px">
+      <div class="section-title"><h2>Bài viết nổi bật</h2><div class="kv"><a href="blog.html">Xem thêm</a></div></div>
+      <div class="blog-cards">
+        <div class="card blog-card"><img src="assets/NatureMaterial.jpg"/><h3>5 mẹo chăm sóc da đơn giản</h3><p style="color:var(--muted)">Các bước dễ làm mỗi ngày...</p></div>
+        <div class="card blog-card"><img src="assets/Showroom2.jpg"/><h3>Refill & tái chế</h3><p style="color:var(--muted)">Hướng dẫn tận dụng vỏ lọ...</p></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+  <div class="container footer-inner">
+    <div style="max-width:520px">
+      <h4>MAI Cocoon</h4>
+      <p>Vẻ đẹp thuần Việt từ thiên nhiên. Sản phẩm thuần thực vật, thân thiện môi trường.</p>
+    </div>
+    <div>
+      <h4>Liên kết</h4>
+      <p><a href="https://cocoonvietnam.com/" target="_blank" style="color:rgba(255,255,255,0.95)">Cocoon Official</a></p>
+      <p><a href="#" style="color:rgba(255,255,255,0.9)">Chính sách đổi trả</a></p>
+    </div>
+    <div class="newsletter">
+      <h4>Đăng ký nhận tin</h4>
+      <div style="display:flex;gap:8px">
+        <input placeholder="Email của bạn" />
+        <button class="btn primary">Đăng ký</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

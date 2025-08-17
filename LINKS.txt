@@ -1,0 +1,2 @@
+Official Cocoon: https://cocoonvietnam.com/
+This demo site is offline static pages. If you deploy to Netlify or GitHub Pages, use index.html as entry.
